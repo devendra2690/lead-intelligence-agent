@@ -1,0 +1,66 @@
+# Lead Intelligence Agent — Configuration
+
+search:
+  queries:
+    # New entrants building supply chains
+    - '"setting up food processing unit" supplier India'
+    - '"new food processing" looking for supplier India'
+    - '"starting food export" supplier manufacturer India'
+    - '"food startup" sourcing supplier India'
+
+    # Active buyers seeking manufacturers
+    - '"looking for food manufacturer" India'
+    - '"need food supplier" wholesale India'
+    - '"sourcing food products" manufacturer India'
+    - '"food distributor" looking for supplier India'
+
+    # Supply chain builders
+    - '"building supply chain" food India'
+    - '"food aggregator" supplier wanted India'
+    - '"contract manufacturing" food products India'
+    - '"private label" food manufacturer India'
+
+    # Export intent
+    - '"food exporter" looking for supplier India'
+    - '"export quality" food supplier wanted India'
+    - '"spice exporter" manufacturer India'
+    - '"agricultural commodities" supplier India'
+
+  results_per_query: 10
+  confidence_threshold: 0.75
+
+schedule:
+  times:
+    - "08:00"
+    - "14:00"
+    - "20:00"
+
+# These tell the LLM what YOUR business actually offers
+# So it can judge relevance correctly
+your_business:
+  offerings:
+    - naturally dehydrated fruits and vegetables
+    - dehydrated powders and flakes
+    - agricultural commodity processing
+    - food grade dried products
+  location: Maharashtra, India
+  type: manufacturer and processor
+
+# What kind of leads you want
+target_leads:
+  types:
+    - buyer looking for supplier
+    - new food business needing vendor
+    - food distributor seeking manufacturer
+    - exporter sourcing raw processed material
+    - trader building supply chain
+  exclude:
+    - existing suppliers advertising their products
+    - blog posts and news articles
+    - job postings
+    - government tenders
+    - research papers
+
+notify:
+  email: true
+  whatsapp: true

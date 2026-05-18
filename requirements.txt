@@ -4,3 +4,5 @@ schedule
 python-dotenv
 twilio
 requests
+pyyaml
+google-search-results
