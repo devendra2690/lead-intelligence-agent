@@ -1,0 +1,6 @@
+anthropic
+google-api-python-client
+schedule
+python-dotenv
+twilio
+requests
